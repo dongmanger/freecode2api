@@ -1,0 +1,15 @@
+# 设备指纹缓存（含本机硬件哈希，禁止提交）
+identity.header
+identity.json
+
+# 任何可能的凭证 / 导出文件
+credential*.json
+cred*.json
+session.json
+*.token
+.env
+.env.*
+
+# 运行产物
+node_modules/
+*.log

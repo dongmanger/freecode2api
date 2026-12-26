@@ -1,0 +1,16 @@
+{
+  "name": "freecode2api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "把 freecode 桌面端的云端推理包装成标准 OpenAI 端点（/v1/chat/completions）",
+  "scripts": {
+    "start": "node relay.mjs",
+    "probe": "node probe.mjs",
+    "selftest": "node selftest.mjs",
+    "verify-identity": "node verify_identity.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
